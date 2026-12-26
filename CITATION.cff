@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite AgroTRACE-Crop and the accompanying regional transfer study."
+title: "AgroTRACE-Crop"
+type: software
+version: "1.0.0"
+authors:
+  - name: "AgroTRACE-Crop contributors"
+license: MIT
+keywords:
+  - regional transfer
+  - potato
+  - winter wheat
+  - radiative transfer
+  - leaf area index
+

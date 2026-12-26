@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agrotrace-crop"
+version = "1.0.0"
+description = "Regional transfer and crop adaptation for UAV-based dry biomass and yield estimation"
+readme = "README.md"
+authors = [{name = "AgroTRACE-Crop contributors"}]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "pandas>=2.0,<4", "tifffile>=2023.9"]
+keywords = ["UAV", "LAI", "biomass", "crop modeling", "transfer learning"]
+
+[project.optional-dependencies]
+training = ["torch>=2.2", "prosail==2.0.5"]
+tutorials = ["jupyterlab>=4"]
+test = ["pytest>=7"]
+
+[project.scripts]
+agrotrace = "agrotrace_crop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"agrotrace_crop.retrieval" = ["weights/*.npz"]
+"agrotrace_crop.wheat" = ["*.npz"]
+"agrotrace_crop" = ["presets/*.json"]
+
