@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+results/
+demo/
+private/
+*.tif
+*.tiff
+*.xls*
+!datasets/Public dataset.xlsx
+*.csv
+!datasets/templates/*.csv
+!datasets/synthetic/*.csv
+*.pth
+*.pt
+*.msi
+*.zip
+*.whl
+.env
