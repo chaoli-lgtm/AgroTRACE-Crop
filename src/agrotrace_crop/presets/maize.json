@@ -1,0 +1,11 @@
+{
+  "crop": "Illustrative maize",
+  "mass_basis": "aboveground dry matter",
+  "harvested_organ": "grain",
+  "extinction": 0.55,
+  "breaks": [0.4, 0.72],
+  "rue": [2.0, 3.1, 1.7],
+  "hi_max": 0.48,
+  "hi_rate": 14.0,
+  "hi_midpoint": 0.76
+}
